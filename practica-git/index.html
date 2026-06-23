@@ -1,10 +1,27 @@
-# Esto crea el archivo index.html con la estructura inicial
-Set-Content index.html '@
 <!DOCTYPE html>
-<html>
-<head><title>Mi Proyecto</title></head>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Unidades Multi-rol</title>
+</head>
 <body>
-<h1>Bienvenido</h1>
+    <h1>Conversor de Unidades</h1>
+    
+    <input type="number" id="inputValue" placeholder="Introduce el valor">
+    
+    <select id="conversionType">
+        <option value="c-f">Celsius a Fahrenheit</option>
+        <option value="f-c">Fahrenheit a Celsius</option>
+        <option value="m-km">Metros a Kilómetros</option>
+        <option value="g-kg">Gramos a Kilogramos</option>
+    </select>
+    
+    <button id="convertBtn">Convertir</button>
+    
+    <div id="resultBox" style="margin-top: 20px; font-weight: bold;">
+        Resultado: --
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
-@'
